@@ -1,0 +1,33 @@
+/* Global app background and basic typography for a friendly, approachable UI */
+html, body, #root {
+	height: 100%;
+	margin: 0;
+}
+
+body {
+	font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans', sans-serif;
+	  /* warm, slightly translucent overlay above the background SVG so the image is visible
+		  but content remains readable */
+		background-image: linear-gradient(rgba(255,244,236,0.16), rgba(255,244,236,0.10)), url('/background.svg');
+		background-size: cover;
+		background-position: center center;
+		background-attachment: fixed;
+		background-repeat: no-repeat;
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+}
+
+/* center app content */
+#root {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	min-height: 100vh;
+}
+
+/* reduce default margins inside main App container */
+.appShell {
+	width: 100%;
+	max-width: 720px;
+	margin: 24px;
+}

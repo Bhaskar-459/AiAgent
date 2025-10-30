@@ -1,0 +1,156 @@
+.chatBotContainer {
+    border-radius: 16px;
+    padding: 28px;
+    width: 100%;
+    max-width: 680px;
+    margin: 28px auto;
+    /* translucent warm card so the kitchen background shows through */
+    /* reduce opacity so the background SVG is more visible */
+    background: linear-gradient(180deg, rgba(255,255,250,0.62), rgba(255,250,244,0.56));
+    /* soft warm border */
+    border: 1px solid rgba(255,230,210,0.6);
+    box-shadow: 0 10px 34px rgba(18,24,33,0.12);
+    -webkit-backdrop-filter: blur(6px) saturate(115%);
+    backdrop-filter: blur(6px) saturate(115%);
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.aiAnswer {
+    margin-bottom: 20px;
+}
+
+.title {
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: #9b5a36;
+    margin-bottom: 12px;
+    text-align: center;
+}
+
+.responseContainer {
+    background: rgba(255,255,250,0.5);
+    border: 1px solid rgba(240,230,220,0.45);
+    border-radius: 10px;
+    padding: 16px;
+    min-height: 120px;
+    max-height: 340px;
+    overflow-y: auto;
+}
+
+.responseText {
+    color: #4a3b34;
+    line-height: 1.6;
+    margin: 0;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+}
+
+.micButton {
+    padding: 14px 20px;
+    background: linear-gradient(180deg,#ffcf9b,#ffad6a);
+    color: #5b2b10;
+    border: none;
+    border-radius: 999px;
+    font-size: 16px;
+    cursor: pointer;
+    box-shadow: 0 10px 28px rgba(255,148,60,0.14);
+}
+
+.transcript {
+    margin-top: 10px;
+    background: rgba(255,250,240,0.6);
+    padding: 10px 12px;
+    border-radius: 8px;
+    color: #5b4636;
+    font-size: 15px;
+}
+
+
+
+.inputContainer {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.input {
+    flex: 1;
+    padding: 12px 16px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: all 0.2s ease;
+    background: #ffffff;
+}
+
+.input:focus {
+    outline: none;
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+.input:disabled {
+    background-color: #f9fafb;
+    color: #6b7280;
+    cursor: not-allowed;
+}
+
+.sendButton {
+    padding: 14px 26px;
+    background: linear-gradient(180deg,#ff8a4b,#ff5f1f);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.12s ease, box-shadow 0.12s ease;
+    min-width: 96px;
+    box-shadow: 0 8px 24px rgba(255,110,60,0.12);
+}
+.sendButton:active { transform: translateY(1px) }
+
+
+.clearButton {
+    padding: 12px 16px;
+    background: #6b7280;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+
+.loading {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 16px;
+    padding: 12px;
+    background: #f0f9ff;
+    border-radius: 8px;
+    color: #0369a1;
+    font-size: 14px;
+}
+
+.controlsLabel {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-left: 8px;
+}
+
+.playControls {
+    margin-top: 12px;
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+
+
